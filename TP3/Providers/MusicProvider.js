@@ -7,5 +7,4 @@ class MusicProvider {
     }
 
 }
-
 module.exports = MusicProvider;

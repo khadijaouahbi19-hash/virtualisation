@@ -1,9 +1,8 @@
 class TopSongsService {
 
     constructor(providers) {
-        this.providers = providers;
+        this.providers = providers; // injection de dépendances
     }
-
     async getTop10(providerName) {
 
         const provider = this.providers[providerName];
